@@ -1,5 +1,11 @@
+import Accordian from "./components/Accordian";
+
 const App = () => {
-  return <div>App</div>;
+  return (
+    <div>
+      <Accordian />
+    </div>
+  );
 };
 
 export default App;
