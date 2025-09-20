@@ -6,7 +6,7 @@ const App = () => {
     <div>
       {/* <Accordian /> */}
       {/* <RandomColor/> */}
-      <StarRating />
+      <StarRating noOfStar={10}/>
     </div>
   );
 };
