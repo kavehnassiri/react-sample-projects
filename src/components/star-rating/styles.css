@@ -1,7 +1,13 @@
 .active {
-  color: #fff700;
+  color: lab(92.36% -17.16 90.34 / 0.854);
 }
 
 .inactive {
   color: #000000;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
