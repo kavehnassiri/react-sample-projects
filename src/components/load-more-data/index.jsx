@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-
+import "./styles.css";
 const Index = () => {
   const [loading, setLoading] = useState(false);
   const [disableButton, setDisableButton] = useState(false);
@@ -44,7 +44,7 @@ const Index = () => {
   }, [products]);
 
   return (
-    <div className="container">
+    <div className="load-container">
       {loading && (
         <>
           <h2>Loading data ! Please wait</h2>
@@ -60,7 +60,7 @@ const Index = () => {
             ))
           : null}
       </div>
-      <div className="butten">
+      <div className="btn">
         <button disabled={disableButton} onClick={() => setCount(count + 1)}>
           Load More Products
         </button>
