@@ -1,6 +1,7 @@
 import Accordian from "./components/accordian/Accordian";
 import ImageSlider from "./components/image-slider/ImageSlider";
 import Index from "./components/load-more-data";
+import QRCodeGenerator from "./components/qr-code-generator";
 import RandomColor from "./components/random-color/RandomColor";
 import StarRating from "./components/star-rating/starRating";
 import TreeView from "./components/tree-view";
@@ -17,7 +18,8 @@ const App = () => {
         page={"1"}
       /> */}
       {/* <Index/> */}
-      <TreeView menus={menus} />
+      {/* <TreeView menus={menus} /> */}
+      <QRCodeGenerator/>
     </div>
   );
 };
