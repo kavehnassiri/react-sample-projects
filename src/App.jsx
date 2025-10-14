@@ -4,6 +4,7 @@ import Index from "./components/load-more-data";
 import QRCodeGenerator from "./components/qr-code-generator/qr-code-generator";
 import RandomColor from "./components/random-color/RandomColor";
 import StarRating from "./components/star-rating/starRating";
+import Theme from "./components/theme";
 import TreeView from "./components/tree-view";
 import menus from "./components/tree-view/data";
 const App = () => {
@@ -19,7 +20,8 @@ const App = () => {
       /> */}
       {/* <Index/> */}
       {/* <TreeView menus={menus} /> */}
-      <QRCodeGenerator/>
+      {/* <QRCodeGenerator/> */}
+      <Theme />
     </div>
   );
 };
