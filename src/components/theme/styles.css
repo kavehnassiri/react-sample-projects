@@ -1,0 +1,68 @@
+/* ||RESET */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+/* ||ROOT */
+:root {
+  --light-h1-color: #000;
+  --dark-h1-color: #fff;
+  --Light-button-color: #fff;
+  --light-bgcolor: #fff;
+  --dark-bgcolor: #000;
+  --light-btn-bgcolor: #000;
+}
+/* ||POSITION */
+.dark,
+.light {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* ||DARK-MODE */
+.dark {
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: var(--dark-bgcolor);
+  transition: all 0.5s;
+}
+.dark h1 {
+  color: var(--dark-h1-color);
+  padding: 15px;
+}
+.dark button {
+  width: 120px;
+  height: 40px;
+  font-weight: bolder;
+  padding: 5px;
+  white-space: nowrap;
+  border-radius: 30px;
+  margin: 10px;
+}
+
+/* ||LIGHT-MODE */
+
+.light {
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: var(--light-bgcolor);
+  transition: all 0.5s;
+}
+.light h1 {
+  color: var(--light-h1-color);
+  padding: 15px;
+}
+.light button {
+  width: 120px;
+  height: 40px;
+  font-weight: bolder;
+  padding: 5px;
+  white-space: nowrap;
+  border-radius: 30px;
+  margin: 10px;
+  color: var(--Light-button-color);
+  background: var(--light-btn-bgcolor);
+}
