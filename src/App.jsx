@@ -4,6 +4,7 @@ import Index from "./components/load-more-data";
 import RandomColor from "./components/random-color/RandomColor";
 import StarRating from "./components/star-rating/starRating";
 import TreeView from "./components/tree-view";
+import menus from "./components/tree-view/data";
 const App = () => {
   return (
     <div>
