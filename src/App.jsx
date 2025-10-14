@@ -3,6 +3,7 @@ import ImageSlider from "./components/image-slider/ImageSlider";
 import Index from "./components/load-more-data";
 import RandomColor from "./components/random-color/RandomColor";
 import StarRating from "./components/star-rating/starRating";
+import TreeView from "./components/tree-view";
 const App = () => {
   return (
     <div>
@@ -14,7 +15,8 @@ const App = () => {
         limit={"10"}
         page={"1"}
       /> */}
-      <Index/>
+      {/* <Index/> */}
+      <TreeView menus={menus} />
     </div>
   );
 };
