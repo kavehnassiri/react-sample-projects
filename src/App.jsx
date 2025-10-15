@@ -3,6 +3,7 @@ import ImageSlider from "./components/image-slider/ImageSlider";
 import Index from "./components/load-more-data";
 import QRCodeGenerator from "./components/qr-code-generator/qr-code-generator";
 import RandomColor from "./components/random-color/RandomColor";
+import ScrollIndicator from "./components/scroll-indicator";
 import StarRating from "./components/star-rating/starRating";
 import Theme from "./components/theme";
 import TreeView from "./components/tree-view";
@@ -21,7 +22,8 @@ const App = () => {
       {/* <Index/> */}
       {/* <TreeView menus={menus} /> */}
       {/* <QRCodeGenerator/> */}
-      <Theme />
+      {/* <Theme /> */}
+      <ScrollIndicator url={"https://dummyjson.com/products?limit=100"} />
     </div>
   );
 };
