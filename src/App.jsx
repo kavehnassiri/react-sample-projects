@@ -1,6 +1,7 @@
 import Accordian from "./components/accordian/Accordian";
 import ImageSlider from "./components/image-slider/ImageSlider";
 import Index from "./components/load-more-data";
+import PopUp from "./components/pop-up/popUp";
 import QRCodeGenerator from "./components/qr-code-generator/qr-code-generator";
 import RandomColor from "./components/random-color/RandomColor";
 import ScrollIndicator from "./components/scroll-indicator";
@@ -23,7 +24,8 @@ const App = () => {
       {/* <TreeView menus={menus} /> */}
       {/* <QRCodeGenerator/> */}
       {/* <Theme /> */}
-      <ScrollIndicator url={"https://dummyjson.com/products?limit=100"} />
+      {/* <ScrollIndicator url={"https://dummyjson.com/products?limit=100"} /> */}
+      <PopUp/>
     </div>
   );
 };
