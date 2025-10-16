@@ -1,0 +1,50 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container button {
+  width: 100px;
+  height: 40px;
+  font-size: bolder;
+  background-color: #000;
+  color: #fff;
+  border-radius: 25px;
+  margin: 10px;
+}
+
+.container {
+  height: 100vh;
+  width: 100vw;
+  background-color: bisque;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+}
+
+.ad-container {
+  position: relative;
+  width: 400px;
+  height: 200px;
+  background: hsla(32, 72%, 37%, 0.69);
+  border-radius: 10px;
+}
+
+.ad {
+  text-align: center;
+}
+.ad p {
+  margin: 10px;
+  padding: 15px;
+}
+.close {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  font-weight: bolder;
+  color: #000;
+  display: block;
+  cursor: pointer;
+}
