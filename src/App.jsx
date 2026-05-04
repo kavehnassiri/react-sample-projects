@@ -9,6 +9,7 @@ import StarRating from "./components/star-rating/starRating";
 import Theme from "./components/theme";
 import TreeView from "./components/tree-view";
 import menus from "./components/tree-view/data";
+import ToDo from "./components/todo-list/Todo";
 const App = () => {
   return (
     <div>
@@ -25,7 +26,8 @@ const App = () => {
       {/* <QRCodeGenerator/> */}
       {/* <Theme /> */}
       {/* <ScrollIndicator url={"https://dummyjson.com/products?limit=100"} /> */}
-      <PopUp/>
+      {/* <PopUp/> */}
+      <ToDo />
     </div>
   );
 };

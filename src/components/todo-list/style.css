@@ -5,7 +5,7 @@
 }
 
 .counter {
-  background: #cbc2d7;
+  background: #490728e6;
   min-width: 100vw;
   min-height: 100vh;
   display: flex;
@@ -15,10 +15,13 @@
 .input {
   margin-top: 4rem;
   width: 500px;
-  min-height: 80px;
-  background-color: #cfca98;
+  min-height: 70px;
+  background-color: #ccbc12;
   padding: 8px;
   border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  justify-content: space-between;
 }
 .input-input {
   padding: 8px;
@@ -35,12 +38,14 @@
   background-color: green;
   color: #e6e4e9;
   border-radius: 8px;
+  display: flex;
+  align-items: center;
 }
 .btn:hover {
   background-color: rgb(9, 99, 9);
 }
 .items {
-  background-color: rgb(16, 184, 153);
+  background-color: rgba(218, 177, 16, 0.821);
   position: relative;
   margin-top: 1rem;
   width: 500px;
@@ -52,6 +57,7 @@
 }
 .dbtn {
   padding: 10px;
+  margin-right: 10px;
   min-width: 80px;
   background-color: rgb(225, 13, 13);
   color: #e6e4e9;
@@ -77,4 +83,5 @@
 .item {
   margin-left: 1rem;
   max-width: 340px;
+  background-color: inherit;
 }
