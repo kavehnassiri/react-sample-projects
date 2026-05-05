@@ -1,15 +1,16 @@
-import Accordian from "./components/accordian/Accordian";
-import ImageSlider from "./components/image-slider/ImageSlider";
-import Index from "./components/load-more-data";
-import PopUp from "./components/pop-up/popUp";
-import QRCodeGenerator from "./components/qr-code-generator/qr-code-generator";
-import RandomColor from "./components/random-color/RandomColor";
-import ScrollIndicator from "./components/scroll-indicator";
-import StarRating from "./components/star-rating/starRating";
-import Theme from "./components/theme";
-import TreeView from "./components/tree-view";
-import menus from "./components/tree-view/data";
-import ToDo from "./components/todo-list/Todo";
+// import Accordian from "./components/accordian/Accordian";
+// import ImageSlider from "./components/image-slider/ImageSlider";
+// import Index from "./components/load-more-data";
+// import PopUp from "./components/pop-up/popUp";
+// import QRCodeGenerator from "./components/qr-code-generator/qr-code-generator";
+// import RandomColor from "./components/random-color/RandomColor";
+// import ScrollIndicator from "./components/scroll-indicator";
+// import StarRating from "./components/star-rating/starRating";
+// import Theme from "./components/theme";
+// import TreeView from "./components/tree-view";
+// import menus from "./components/tree-view/data";
+// import ToDo from "./components/todo-list/Todo";
+import QuizApp from "./components/quiz-app/QuizApp";
 const App = () => {
   return (
     <div>
@@ -27,7 +28,8 @@ const App = () => {
       {/* <Theme /> */}
       {/* <ScrollIndicator url={"https://dummyjson.com/products?limit=100"} /> */}
       {/* <PopUp/> */}
-      <ToDo />
+      {/* <ToDo /> */}
+      <QuizApp />
     </div>
   );
 };
