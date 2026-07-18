@@ -11,6 +11,7 @@
 // import menus from "./components/tree-view/data";
 // import ToDo from "./components/todo-list/Todo";
 import QuizApp from "./components/quiz-app/QuizApp";
+import WordleApp from "./components/wordle-clone/WordleApp";
 const App = () => {
   return (
     <div>
@@ -29,7 +30,8 @@ const App = () => {
       {/* <ScrollIndicator url={"https://dummyjson.com/products?limit=100"} /> */}
       {/* <PopUp/> */}
       {/* <ToDo /> */}
-      <QuizApp />
+      {/* <QuizApp /> */}
+      < WordleApp/>
     </div>
   );
 };
